@@ -31,3 +31,14 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Gradle ###
+.gradle/
+/build/
+# 프로젝트의 빌드 결과물 디렉토리
+
+# Gradle GUI config
+gradle-app.setting
+
+# 빌드 캐시 파일
+.gradletasknamecache
