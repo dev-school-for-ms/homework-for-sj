@@ -1,21 +1,11 @@
-.gradle
-build/
-!gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
-.kotlin
-
 ### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
-*.iml
-*.ipr
+# IntelliJ IDEA에서 생성되는 프로젝트 설정 디렉토리 무시
+.idea/
+
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+.kotlin
 
 ### Eclipse ###
 .apt_generated
@@ -42,5 +32,13 @@ bin/
 ### Mac OS ###
 .DS_Store
 
-### personal ###
-.idea/
+### Gradle ###
+.gradle/
+/build/
+# 프로젝트의 빌드 결과물 디렉토리
+
+# Gradle GUI config
+gradle-app.setting
+
+# 빌드 캐시 파일
+.gradletasknamecache
